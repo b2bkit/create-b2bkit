@@ -1,0 +1,13 @@
+{
+  "name": "create-b2bkit",
+  "version": "0.0.1",
+  "description": "Create a B2BKit project: B2B SaaS on Web, iOS & Android from one monorepo.",
+  "type": "module",
+  "bin": { "create-b2bkit": "bin/create-b2bkit.js" },
+  "files": ["bin"],
+  "engines": { "node": ">=22" },
+  "license": "MIT",
+  "homepage": "https://b2bkit.dev",
+  "repository": { "type": "git", "url": "git+https://github.com/b2bkit/create-b2bkit.git" },
+  "keywords": ["b2b", "saas", "starter", "nextjs", "expo", "hono", "monorepo"]
+}
